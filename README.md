@@ -1,7 +1,18 @@
-# AI Text Summarizer (Streamlit)
+# 📝 AI Text Summarizer
 
-A minimal Streamlit app with tabs ("Paste Text", "Paste URL", "About") and a dark theme.
-Uses an open-source BART summarizer—no API key required.
+A lightweight Streamlit app that summarizes pasted text or fetched web articles using open-source Hugging Face models (e.g., `t5-small`).  
+No API keys required. Works locally and on Streamlit Community Cloud.
+
+**Features**
+- Paste text or fetch an article by URL
+- Choose summary length, tone, and output format (paragraphs/bullets)
+- Fast first run with small models; swap to larger models for quality
+- Dark theme and simple UI
+
+**Tech**
+- Python, Streamlit
+- Hugging Face `transformers` + PyTorch
+- Optional: `trafilatura` for URL content extraction
 
 ## Run locally
 ```bash
@@ -15,6 +26,13 @@ streamlit run app.py
 2. In Streamlit Cloud, click **New app** and select the repo/branch.
 3. Keep defaults (Python 3.11), deploy.
 4. First run takes ~1–2 minutes to download the model.
+
+🙌 Support My Work
+If this project helped you or inspired you in any way, you can support me below.
+Your support helps me continue learning and building smarter tools ❤️
+
+Buy Me a Coffee
+https://buymeacoffee.com/mzain161
 
 ## Notes
 - URL mode uses **trafilatura** for article text extraction.
